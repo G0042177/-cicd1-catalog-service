@@ -1,4 +1,4 @@
-Catalog Service
+Catalog  Service
 
 This service lets you add products and view all products.
 
